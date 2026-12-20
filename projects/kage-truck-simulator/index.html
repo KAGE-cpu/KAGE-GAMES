@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#050914" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="A mobile-first 3D KAGE truck-driving experience in an original service garage." />
+    <title>KAGE Truck Simulator · Service Bay</title>
+  </head>
+  <body>
+    <main id="app" aria-label="KAGE Truck Simulator">
+      <canvas id="game-canvas" aria-label="Interactive 3D KAGE truck and garage"></canvas>
+      <div id="loading-screen" class="loading-screen">
+        <div class="loading-mark">KAGE<span>影</span></div>
+        <div class="loading-copy">INITIALIZING POWERTRAIN</div>
+        <div class="loading-track"><i></i></div>
+        <div class="loading-status" id="loading-status">Building service bay…</div>
+      </div>
+      <div id="hud" class="hud"></div>
+      <div id="rotate-notice" class="rotate-notice" aria-hidden="true">
+        <div class="rotate-device" aria-hidden="true">▱</div>
+        <strong>TURN YOUR DEVICE</strong>
+        <span>KAGE preview is designed for landscape driving.</span>
+      </div>
+      <noscript>This simulator needs JavaScript and WebGL enabled.</noscript>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: kage-truck-simulator
+    runtime: static
+    rootDir: projects/kage-truck-simulator
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: accelerometer=(self), gyroscope=(self), magnetometer=(self)
